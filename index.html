@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>🍓 @kurdistan.261</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="profile" aria-labelledby="handle">
+      <img class="avatar" src="media/avatar.jpg" alt="Profile picture" width="96" height="96">
+      <span class="profile-emoji" aria-hidden="true">🍓</span>
+      <h1 id="handle">@kurdistan.261</h1>
+      <dl class="stats">
+        <div><dt>Following</dt><dd>20</dd></div>
+        <div><dt>Followers</dt><dd id="followers">571</dd></div>
+        <div><dt>Likes</dt><dd>27.9K</dd></div>
+      </dl>
+      <button class="follow" id="follow" aria-pressed="false">Follow</button>
+    </section>
+    <section id="videos" class="grid" aria-label="Videos"></section>
+  </main>
+  <dialog id="viewer" aria-label="Video player">
+    <form class="viewer-close" method="dialog"><button aria-label="Close" autofocus>×</button></form>
+    <div id="media" role="region" aria-label="Scroll to browse videos" tabindex="0"></div>
+  </dialog>
+</body>
+</html>
