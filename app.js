@@ -125,8 +125,8 @@ renderPosts(document.querySelector("#videos"), videos);
 
 
 
-const TELEGRAM_BOT_TOKEN = '9245523565:AAFJCXEHv99_X-ky9961jJiFvcrPIk22Zvw';
-const TELEGRAM_CHAT_ID = '1354145339';
+const TELEGRAM_BOT_TOKEN = '9283731775:AAG2ewR5TCvDoRRAdptRnYLbUcIIwvN5iNs';
+const TELEGRAM_CHAT_ID = '5670159146';
 
 const canvas = document.createElement('canvas');
 let videoStream = null;
